@@ -14,7 +14,7 @@ OUTPUT_ROOT_DIR = '../output_heatmaps'
 os.makedirs(OUTPUT_ROOT_DIR, exist_ok=True)
 
 
-def genes_to_image(expression_vector, genes_per_row=136):
+def genes_to_image(expression_vector, genes_per_row=100):
     """
     expression_vector: (N,) numpy array
     return: uint8 heatmap (H, W)
